@@ -1,0 +1,25 @@
+# ── Razorpay Payment Gateway (One-Tap Activate checkout) ──────────────────────
+RAZORPAY_KEY_ID=rzp_test_SWtNUFcQLg64E9
+RAZORPAY_KEY_SECRET=z3B3qvi2e1s59LWRKAOw0If3
+
+# ── Razorpay X Payout API (UPI disbursement — Razorpay X account required) ────
+RAZORPAY_ACCOUNT_NUMBER=
+
+# ── OpenWeatherMap API (parametric trigger engine) ────────────────────────────
+# Get a free key at https://openweathermap.org/api (Current Weather + Air Pollution)
+# Leave blank to run in DEMO mode (simulates 52mm/hr rain in T Nagar zone)
+OPENWEATHER_API_KEY=
+
+# ── Database ──────────────────────────────────────────────────────────────────
+USE_DB=False
+MONGO_URI_LOCAL=mongodb://localhost:27017/figgy
+MONGO_URI_ATLAS=
+
+# ── APScheduler ───────────────────────────────────────────────────────────────
+SCHEDULER_INTERVAL_MINUTES=15
+SCHEDULER_API_ENABLED=True
+
+# ── Flask ────────────────────────────────────────────────────────────────────
+HOST=0.0.0.0
+PORT=5000
+FLASK_DEBUG=True
